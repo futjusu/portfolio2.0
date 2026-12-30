@@ -1,0 +1,17 @@
+@import "tailwindcss";
+html{scroll-behavior:smooth}
+body{background:#050505;color:#d7ddd9;font-family:ui-sans-serif,system-ui,sans-serif;overflow-x:hidden}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:40;background:repeating-linear-gradient(0deg,transparent 0 3px,#ffffff06 3px 4px)}
+section{max-width:68rem;margin:auto;padding:6rem 1.5rem;scroll-margin-top:3rem}
+h2{font-size:2rem;font-weight:700;color:#fff;margin-bottom:2rem}
+.mono{font-family:ui-monospace,Menlo,Consolas,monospace}
+.card{position:relative;overflow:hidden;border:1px solid #1f2a23;background:#0b0e0ccc;padding:1.5rem;border-radius:4px;transition:border-color .3s,transform .2s}
+.card:hover{border-color:#39ff88}
+.card:hover::before{content:"";position:absolute;left:0;right:0;height:2px;background:#39ff88;animation:scan 1.4s linear infinite}
+@keyframes scan{from{top:0}to{top:100%}}
+.btn{display:inline-flex;gap:.5rem;align-items:center;border:1px solid #39ff88;padding:.75rem 1.25rem;color:#39ff88;transition:transform .15s,background .2s}
+.btn:hover{background:#39ff8818}
+.glitch:hover,.glitch.auto{animation:glitch 3s steps(1) infinite}
+@keyframes glitch{0%,92%,100%{text-shadow:none}93%{text-shadow:3px 0 #3aa0ff,-3px 0 #39ff88}96%{text-shadow:-2px 0 #3aa0ff,2px 0 #39ff88}}
+:focus-visible{outline:2px solid #3aa0ff;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;scroll-behavior:auto!important}}
